@@ -50,11 +50,11 @@ To run an ASP.Net application locally, you need to have access to a database ser
 
 7. In your web browser, navigate to site url. You will be forwarded automatically to the setup page. Set the site title, time zone, and admin user account email and password before continuing.
 
-![Graffiti CMS Setup Image](http://image-url)
+![Graffiti CMS Setup Image](https://github.com/netsrotr/GraffitiCms/blob/master/Trunk/doc/images/cms_setup_1.jpg)
 
 8. You will be forwarded to _/graffiti-admin/_ to access the login page.
 
-![Graffiti CMS Login Pagep Image](http://image-url)
+![Graffiti CMS Login Pagep Image](https://github.com/netsrotr/GraffitiCms/blob/master/Trunk/doc/images/login_page.png)
 
 _When you login for the first time, the dashboard will be empty because there is no content in the database._
 
